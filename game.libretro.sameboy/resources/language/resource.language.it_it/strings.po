@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.sameboy\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-23 22:56i\n"
-"PO-Revision-Date: 2026-08-22 22:47+0000\n"
+"PO-Revision-Date: 2026-12-07 11:10+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-sameboy/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - Game Boy / Color (SameBoy)"
@@ -23,7 +23,7 @@ msgstr "Nintendo - Game Boy / Color (SameBoy)"
 
 msgctxt "Addon Description"
 msgid "SameBoy is an open source Gameboy (DMG) and Gameboy Color (CGB) emulator, written in portable C."
-msgstr "SameBoy è un emulatore open source per Game Boy (DMG) e Game Boy Color (CGB), scritto in C portabile."
+msgstr "SameBoy è un emulatore open source di Game Boy (DMG) e Game Boy Color (CGB), scritto in C portabile."
 
 msgctxt "#30030"
 msgid "System"
@@ -79,15 +79,15 @@ msgstr "Accurato"
 
 msgctxt "#30043"
 msgid "Enables the emulation of the link cable, allowing communication and exchange of data between two Game Boy systems."
-msgstr "Attiva l'emulazione del cavo link, consentendo la comunicazione e lo scambio di dati tra due sistemi Game Boy."
+msgstr "Abilita l'emulazione del cavo link, consentendo la comunicazione e lo scambio di dati tra due sistemi Game Boy."
 
 msgctxt "#30044"
 msgid "Enabled"
-msgstr "Attivato"
+msgstr "Abilitato"
 
 msgctxt "#30045"
 msgid "Disabled"
-msgstr "Disattivato"
+msgstr "Disabilitato"
 
 msgctxt "#30046"
 msgid "When emulating two systems at once, this option defines the respective position of the two screens."
@@ -127,11 +127,11 @@ msgstr "Video"
 
 msgctxt "#30055"
 msgid "Configure display parameters: palette selection, colour correction, screen border."
-msgstr "Configura i parametri di visualizzazione: selezione della palette, correzione del colore, bordo dello schermo."
+msgstr "Configura i parametri di visualizzazione: selezione della tavolozza, correzione del colore, bordo dello schermo."
 
 msgctxt "#30056"
 msgid "Selects the color palette that should be used when playing Game Boy games."
-msgstr "Seleziona la palette di colori da usare quando si gioca a giochi Game Boy."
+msgstr "Seleziona la tavolozza di colori da usare quando si gioca a giochi Game Boy."
 
 msgctxt "#30057"
 msgid "Greyscale"
@@ -279,11 +279,11 @@ msgstr "Solo per Super Game Boy"
 
 msgctxt "#30093"
 msgid "Selects the color palette that should be used when playing Game Boy games on Game Boy #1."
-msgstr "Seleziona la palette di colori da usare quando si gioca a giochi Game Boy su Game Boy #1."
+msgstr "Seleziona la tavolozza di colori da usare quando si gioca a giochi Game Boy su Game Boy #1."
 
 msgctxt "#30094"
 msgid "Selects the color palette that should be used when playing Game Boy games on Game Boy #2."
-msgstr "Seleziona la palette di colori da usare quando si gioca a giochi Game Boy su Game Boy #2."
+msgstr "Seleziona la tavolozza di colori da usare quando si gioca a giochi Game Boy su Game Boy #2."
 
 msgctxt "#30095"
 msgid "Defines which type of color correction should be applied when playing Game Boy Color games on Game Boy #1."
@@ -311,7 +311,7 @@ msgstr "Configura l'emulazione audio: filtro passa-alto, interferenza elettrica.
 
 msgctxt "#30101"
 msgid "Applies a filter to the audio output, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr "Applica un filtro all'uscita audio, rimuovendo alcuni schiocchi causati dall'offset DC. Se disattivato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
+msgstr "Applica un filtro all'uscita audio, rimuovendo alcuni schiocchi causati dall'offset DC. Se disabilitato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
 
 msgctxt "#30102"
 msgid "Preserve Waveform"
@@ -407,7 +407,7 @@ msgstr "100%"
 
 msgctxt "#30125"
 msgid "Applies a filter to the audio output for Game Boy #1, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr "Applica un filtro all'uscita audio per Game Boy #1, rimuovendo alcuni schiocchi causati dall'offset DC. Se disattivato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
+msgstr "Applica un filtro all'uscita audio per Game Boy #1, rimuovendo alcuni schiocchi causati dall'offset DC. Se disabilitato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
 
 msgctxt "#30126"
 msgid "disabled"
@@ -415,7 +415,7 @@ msgstr "disabilitato"
 
 msgctxt "#30127"
 msgid "Applies a filter to the audio output for Game Boy #2, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr "Applica un filtro all'uscita audio per Game Boy #2, rimuovendo alcuni schiocchi causati dall'offset DC. Se disattivato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
+msgstr "Applica un filtro all'uscita audio per Game Boy #2, rimuovendo alcuni schiocchi causati dall'offset DC. Se disabilitato, il suono verrà riprodotto così come generato dall'APU del Game Boy, ma si sentiranno schiocchi quando l'emulatore viene messo in pausa o ripreso. 'Accurato' applica un filtro globale, mascherando gli schiocchi ma riducendo anche le frequenze più basse. 'Preserva forma d'onda' applica il filtro solo all'offset DC."
 
 msgctxt "#30128"
 msgid "Controls the volume of the buzzing effect caused by the electrical interference between the Game Boy SoC and the system speakers on Game Boy #1."
@@ -439,7 +439,7 @@ msgstr "Definisce quale tipo di contenuto deve attivare gli effetti di vibrazion
 
 msgctxt "#30133"
 msgid "Only for rumble-enabled games"
-msgstr "Solo per giochi con vibrazione attivata"
+msgstr "Solo per i giochi con vibrazione abilitata"
 
 msgctxt "#30134"
 msgid "Never"
@@ -455,23 +455,23 @@ msgstr "Definisce quale tipo di contenuto deve attivare gli effetti di vibrazion
 
 msgctxt "#30137"
 msgid "Game Boy Advance"
-msgstr ""
+msgstr "Game Boy Advance"
 
 msgctxt "#30138"
 msgid "Super Game Boy PAL"
-msgstr ""
+msgstr "Super Game Boy PAL"
 
 msgctxt "#30139"
 msgid "Super Game Boy 2"
-msgstr ""
+msgstr "Super Game Boy 2"
 
 msgctxt "#30140"
 msgid "Emulated Model (Requires Restart)"
-msgstr "Modello emulato (richiede riavvio)"
+msgstr "Modello emulato (riavvio richiesto)"
 
 msgctxt "#30141"
 msgid "Auto Detected SGB Model (Requires Restart)"
-msgstr "Modello SGB rilevato automaticamente (richiede riavvio)"
+msgstr "Modello SGB rilevato automaticamente (riavvio richiesto)"
 
 msgctxt "#30142"
 msgid "Real Time Clock Emulation"
@@ -483,7 +483,7 @@ msgstr "Emulazione cavo link"
 
 msgctxt "#30144"
 msgid "Screen Layout"
-msgstr "Layout schermo"
+msgstr "Disposizione degli schermi"
 
 msgctxt "#30145"
 msgid "Audio Output"
@@ -491,19 +491,19 @@ msgstr "Uscita audio"
 
 msgctxt "#30146"
 msgid "Emulated Model for Game Boy #1 (Requires Restart)"
-msgstr "Modello emulato per Game Boy #1 (richiede riavvio)"
+msgstr "Modello emulato per Game Boy #1 (riavvio richiesto)"
 
 msgctxt "#30147"
 msgid "Auto Detected SGB Model for Game Boy #1 (Requires Restart)"
-msgstr "Modello SGB rilevato automaticamente per Game Boy #1 (richiede riavvio)"
+msgstr "Modello SGB rilevato automaticamente per Game Boy #1 (riavvio richiesto)"
 
 msgctxt "#30148"
 msgid "Emulated Model for Game Boy #2 (Requires Restart)"
-msgstr "Modello emulato per Game Boy #2 (richiede riavvio)"
+msgstr "Modello emulato per Game Boy #2 (riavvio richiesto)"
 
 msgctxt "#30149"
 msgid "Auto Detected SGB Model for Game Boy #2 (Requires Restart)"
-msgstr "Modello SGB rilevato automaticamente per Game Boy #2 (richiede riavvio)"
+msgstr "Modello SGB rilevato automaticamente per Game Boy #2 (riavvio richiesto)"
 
 msgctxt "#30150"
 msgid "GB Mono Palette"
@@ -551,7 +551,7 @@ msgstr "Filtro passa-alto"
 
 msgctxt "#30161"
 msgid "Interference Volume"
-msgstr "Volume interferenza"
+msgstr "Volume dell'interferenza"
 
 msgctxt "#30162"
 msgid "Highpass Filter for Game Boy #1"
@@ -563,11 +563,11 @@ msgstr "Filtro passa-alto per Game Boy #2"
 
 msgctxt "#30164"
 msgid "Interference Volume for Game Boy #1"
-msgstr "Volume interferenza per Game Boy #1"
+msgstr "Volume dell'interferenza per Game Boy #1"
 
 msgctxt "#30165"
 msgid "Interference Volume for Game Boy #2"
-msgstr "Volume interferenza per Game Boy #2"
+msgstr "Volume dell'interferenza per Game Boy #2"
 
 msgctxt "#30166"
 msgid "Rumble Mode"
