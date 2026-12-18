@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.sameboy\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-23 22:56i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-18 18:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-sameboy/es_es/>\n"
 "Language: es_es\n"
@@ -27,99 +27,99 @@ msgstr "SameBoy es un emulador de código abierto de Gameboy (DMG) y Gameboy Col
 
 msgctxt "#30030"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30031"
 msgid "Configure base hardware selection."
-msgstr ""
+msgstr "Configura la selección del hardware base."
 
 msgctxt "#30032"
 msgid "Chooses which system model the content should be started on. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Elige el modelo de sistema con el que se inicia el contenido. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30033"
 msgid "Auto Detect DMG/CGB"
-msgstr ""
+msgstr "Detección Automática DMG/CGB"
 
 msgctxt "#30034"
 msgid "Auto Detect DMG/SGB/CGB"
-msgstr ""
+msgstr "Detección Automática DMG/SGB/CGB"
 
 msgctxt "#30035"
 msgid "Game Boy (DMG-CPU B)"
-msgstr ""
+msgstr "Game Boy (DMG-CPU B)"
 
 msgctxt "#30036"
 msgid "Game Boy Color (CPU-CGB C) (Experimental)"
-msgstr ""
+msgstr "Game Boy Color (CPU-CGB C) (Experimental)"
 
 msgctxt "#30037"
 msgid "Game Boy Color (CPU-CGB E)"
-msgstr ""
+msgstr "Game Boy Color (CPU-CGB E)"
 
 msgctxt "#30038"
 msgid "Super Game Boy NTSC"
-msgstr ""
+msgstr "Super Game Boy NTSC"
 
 msgctxt "#30039"
 msgid "Specifies which model of Super Game Boy hardware to emulate when SGB content is automatically detected. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Especifica qué modelo de hardware Super Game Boy se emula cuando se detecta automáticamente contenido SGB. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30040"
 msgid "Specifies how the emulation of the real-time clock feature used in certain Game Boy and Game Boy Color games should function."
-msgstr ""
+msgstr "Especifica cómo funciona la emulación del reloj en tiempo real que usan algunos juegos de Game Boy y Game Boy Color."
 
 msgctxt "#30041"
 msgid "Sync to System Clock"
-msgstr ""
+msgstr "Sincronizar con el Reloj del Sistema"
 
 msgctxt "#30042"
 msgid "Accurate"
-msgstr ""
+msgstr "Preciso"
 
 msgctxt "#30043"
 msgid "Enables the emulation of the link cable, allowing communication and exchange of data between two Game Boy systems."
-msgstr ""
+msgstr "Activa la emulación del cable link, que permite la comunicación y el intercambio de datos entre dos sistemas Game Boy."
 
 msgctxt "#30044"
 msgid "Enabled"
-msgstr ""
+msgstr "Activado"
 
 msgctxt "#30045"
 msgid "Disabled"
-msgstr ""
+msgstr "Desactivado"
 
 msgctxt "#30046"
 msgid "When emulating two systems at once, this option defines the respective position of the two screens."
-msgstr ""
+msgstr "Al emular dos sistemas a la vez, esta opción define la posición de cada una de las dos pantallas."
 
 msgctxt "#30047"
 msgid "Top-Down"
-msgstr ""
+msgstr "Arriba-Abajo"
 
 msgctxt "#30048"
 msgid "Left-Right"
-msgstr ""
+msgstr "Izquierda-Derecha"
 
 msgctxt "#30049"
 msgid "Selects which of the two emulated Game Boy systems should output audio."
-msgstr ""
+msgstr "Selecciona cuál de los dos sistemas Game Boy emulados emite el audio."
 
 msgctxt "#30050"
 msgid "Chooses which system model the content should be started on for Game Boy #1. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Elige el modelo de sistema con el que se inicia el contenido para Game Boy #1. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30051"
 msgid "Specifies which model of Super Game Boy hardware to emulate when SGB content is automatically detected for Game Boy #1. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Especifica qué modelo de hardware Super Game Boy se emula cuando se detecta automáticamente contenido SGB para Game Boy #1. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30052"
 msgid "Chooses which system model the content should be started on for Game Boy #2. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Elige el modelo de sistema con el que se inicia el contenido para Game Boy #2. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30053"
 msgid "Specifies which model of Super Game Boy hardware to emulate when SGB content is automatically detected for Game Boy #2. This option requires a content restart in order to take effect."
-msgstr ""
+msgstr "Especifica qué modelo de hardware Super Game Boy se emula cuando se detecta automáticamente contenido SGB para Game Boy #2. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30054"
 msgid "Video"
@@ -127,199 +127,199 @@ msgstr "Vídeo"
 
 msgctxt "#30055"
 msgid "Configure display parameters: palette selection, colour correction, screen border."
-msgstr ""
+msgstr "Configura los parámetros de visualización: selección de paleta, corrección de color y borde de pantalla."
 
 msgctxt "#30056"
 msgid "Selects the color palette that should be used when playing Game Boy games."
-msgstr ""
+msgstr "Selecciona la paleta de colores que se usa al jugar a juegos de Game Boy."
 
 msgctxt "#30057"
 msgid "Greyscale"
-msgstr ""
+msgstr "Escala de Grises"
 
 msgctxt "#30058"
 msgid "Lime (Game Boy)"
-msgstr ""
+msgstr "Lima (Game Boy)"
 
 msgctxt "#30059"
 msgid "Olive (Game Boy Pocket)"
-msgstr ""
+msgstr "Oliva (Game Boy Pocket)"
 
 msgctxt "#30060"
 msgid "Teal (Game Boy Light)"
-msgstr ""
+msgstr "Verde Azulado (Game Boy Light)"
 
 msgctxt "#30061"
 msgid "Defines which type of color correction should be applied when playing Game Boy Color games."
-msgstr ""
+msgstr "Define qué tipo de corrección de color se aplica al jugar a juegos de Game Boy Color."
 
 msgctxt "#30062"
 msgid "Modern – Balanced"
-msgstr ""
+msgstr "Moderna – Equilibrada"
 
 msgctxt "#30063"
 msgid "Modern – Accurate"
-msgstr ""
+msgstr "Moderna – Precisa"
 
 msgctxt "#30064"
 msgid "Modern – Boost Contrast"
-msgstr ""
+msgstr "Moderna – Aumentar Contraste"
 
 msgctxt "#30065"
 msgid "Reduce Contrast"
-msgstr ""
+msgstr "Reducir Contraste"
 
 msgctxt "#30066"
 msgid "Correct Color Curves"
-msgstr ""
+msgstr "Corregir Curvas de Color"
 
 msgctxt "#30067"
 msgid "Harsh Reality (Low Contrast)"
-msgstr ""
+msgstr "Realidad Cruda (Bajo Contraste)"
 
 msgctxt "#30068"
 msgid "Simulates an ambient light's effect on non-backlit Game Boy screens, by setting a user-controlled color temperature. This option has no effect if the content is run on an original Game Boy (DMG) emulated model."
-msgstr ""
+msgstr "Simula el efecto de la luz ambiente en las pantallas de Game Boy sin retroiluminación, mediante una temperatura de color ajustable. Esta opción no tiene efecto si el contenido se ejecuta en un modelo emulado de Game Boy original (DMG)."
 
 msgctxt "#30069"
 msgid "1000K (Warmest)"
-msgstr ""
+msgstr "1000K (Más Cálida)"
 
 msgctxt "#30070"
 msgid "1550K"
-msgstr ""
+msgstr "1550K"
 
 msgctxt "#30071"
 msgid "2100K"
-msgstr ""
+msgstr "2100K"
 
 msgctxt "#30072"
 msgid "2650K"
-msgstr ""
+msgstr "2650K"
 
 msgctxt "#30073"
 msgid "3200K"
-msgstr ""
+msgstr "3200K"
 
 msgctxt "#30074"
 msgid "3750K"
-msgstr ""
+msgstr "3750K"
 
 msgctxt "#30075"
 msgid "4300K"
-msgstr ""
+msgstr "4300K"
 
 msgctxt "#30076"
 msgid "4850K"
-msgstr ""
+msgstr "4850K"
 
 msgctxt "#30077"
 msgid "5400K"
-msgstr ""
+msgstr "5400K"
 
 msgctxt "#30078"
 msgid "5950K"
-msgstr ""
+msgstr "5950K"
 
 msgctxt "#30079"
 msgid "6500K (Neutral White)"
-msgstr ""
+msgstr "6500K (Blanco Neutro)"
 
 msgctxt "#30080"
 msgid "7050K"
-msgstr ""
+msgstr "7050K"
 
 msgctxt "#30081"
 msgid "7600K"
-msgstr ""
+msgstr "7600K"
 
 msgctxt "#30082"
 msgid "8150K"
-msgstr ""
+msgstr "8150K"
 
 msgctxt "#30083"
 msgid "8700K"
-msgstr ""
+msgstr "8700K"
 
 msgctxt "#30084"
 msgid "9250K"
-msgstr ""
+msgstr "9250K"
 
 msgctxt "#30085"
 msgid "9800K"
-msgstr ""
+msgstr "9800K"
 
 msgctxt "#30086"
 msgid "10350K"
-msgstr ""
+msgstr "10350K"
 
 msgctxt "#30087"
 msgid "10900K"
-msgstr ""
+msgstr "10900K"
 
 msgctxt "#30088"
 msgid "11450K"
-msgstr ""
+msgstr "11450K"
 
 msgctxt "#30089"
 msgid "12000K (Coolest)"
-msgstr ""
+msgstr "12000K (Más Fría)"
 
 msgctxt "#30090"
 msgid "Defines when to display an on-screen border around the content."
-msgstr ""
+msgstr "Define cuándo se muestra un borde en pantalla alrededor del contenido."
 
 msgctxt "#30091"
 msgid "Always"
-msgstr ""
+msgstr "Siempre"
 
 msgctxt "#30092"
 msgid "Only for Super Game Boy"
-msgstr ""
+msgstr "Solo para Super Game Boy"
 
 msgctxt "#30093"
 msgid "Selects the color palette that should be used when playing Game Boy games on Game Boy #1."
-msgstr ""
+msgstr "Selecciona la paleta de colores que se usa al jugar a juegos de Game Boy en Game Boy #1."
 
 msgctxt "#30094"
 msgid "Selects the color palette that should be used when playing Game Boy games on Game Boy #2."
-msgstr ""
+msgstr "Selecciona la paleta de colores que se usa al jugar a juegos de Game Boy en Game Boy #2."
 
 msgctxt "#30095"
 msgid "Defines which type of color correction should be applied when playing Game Boy Color games on Game Boy #1."
-msgstr ""
+msgstr "Define qué tipo de corrección de color se aplica al jugar a juegos de Game Boy Color en Game Boy #1."
 
 msgctxt "#30096"
 msgid "Defines which type of color correction should be applied when playing Game Boy Color games on Game Boy #2."
-msgstr ""
+msgstr "Define qué tipo de corrección de color se aplica al jugar a juegos de Game Boy Color en Game Boy #2."
 
 msgctxt "#30097"
 msgid "Simulates an ambient light's effect on non-backlit Game Boy screens, by setting a user-controlled color temperature applied to the screen of Game Boy #1. This option has no effect if the content is run on an original Game Boy (DMG) emulated model."
-msgstr ""
+msgstr "Simula el efecto de la luz ambiente en las pantallas de Game Boy sin retroiluminación, mediante una temperatura de color ajustable aplicada a la pantalla de Game Boy #1. Esta opción no tiene efecto si el contenido se ejecuta en un modelo emulado de Game Boy original (DMG)."
 
 msgctxt "#30098"
 msgid "Simulates an ambient light's effect on non-backlit Game Boy screens, by setting a user-controlled color temperature applied to the screen of Game Boy #2. This option has no effect if the content is run on an original Game Boy (DMG) emulated model."
-msgstr ""
+msgstr "Simula el efecto de la luz ambiente en las pantallas de Game Boy sin retroiluminación, mediante una temperatura de color ajustable aplicada a la pantalla de Game Boy #2. Esta opción no tiene efecto si el contenido se ejecuta en un modelo emulado de Game Boy original (DMG)."
 
 msgctxt "#30099"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30100"
 msgid "Configure audio emulation: highpass filter, electrical interference."
-msgstr ""
+msgstr "Configura la emulación del audio: filtro de paso alto e interferencia eléctrica."
 
 msgctxt "#30101"
 msgid "Applies a filter to the audio output, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr ""
+msgstr "Aplica un filtro a la salida de audio que elimina ciertos chasquidos causados por el DC Offset. Si se desactiva, el sonido se reproduce tal como lo genera la APU de la Game Boy, pero se oirán chasquidos al pausar o reanudar el emulador. 'Preciso' aplica un filtro global que enmascara los chasquidos, pero también reduce las frecuencias bajas. 'Conservar Forma de Onda' aplica el filtro solo al DC Offset."
 
 msgctxt "#30102"
 msgid "Preserve Waveform"
-msgstr ""
+msgstr "Conservar Forma de Onda"
 
 msgctxt "#30103"
 msgid "Controls the volume of the buzzing effect caused by the electrical interference between the Game Boy SoC and the system speakers."
-msgstr ""
+msgstr "Controla el volumen del zumbido causado por la interferencia eléctrica entre el SoC de la Game Boy y los altavoces del sistema."
 
 msgctxt "#30104"
 msgid "0%"
@@ -407,63 +407,63 @@ msgstr "100%"
 
 msgctxt "#30125"
 msgid "Applies a filter to the audio output for Game Boy #1, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr ""
+msgstr "Aplica un filtro a la salida de audio de Game Boy #1 que elimina ciertos chasquidos causados por el DC Offset. Si se desactiva, el sonido se reproduce tal como lo genera la APU de la Game Boy, pero se oirán chasquidos al pausar o reanudar el emulador. 'Preciso' aplica un filtro global que enmascara los chasquidos, pero también reduce las frecuencias bajas. 'Conservar Forma de Onda' aplica el filtro solo al DC Offset."
 
 msgctxt "#30126"
 msgid "disabled"
-msgstr ""
+msgstr "desactivado"
 
 msgctxt "#30127"
 msgid "Applies a filter to the audio output for Game Boy #2, removing certain pop sounds caused by the DC Offset. If disabled, the sound will be rendered as output by the Game Boy APU, but popping effects will be heard when the emulator is paused or resumed. 'Accurate' will apply a global filter, masking popping sounds while also reducing lower frequencies. 'Preserve Waveform' applies the filter only to the DC Offset."
-msgstr ""
+msgstr "Aplica un filtro a la salida de audio de Game Boy #2 que elimina ciertos chasquidos causados por el DC Offset. Si se desactiva, el sonido se reproduce tal como lo genera la APU de la Game Boy, pero se oirán chasquidos al pausar o reanudar el emulador. 'Preciso' aplica un filtro global que enmascara los chasquidos, pero también reduce las frecuencias bajas. 'Conservar Forma de Onda' aplica el filtro solo al DC Offset."
 
 msgctxt "#30128"
 msgid "Controls the volume of the buzzing effect caused by the electrical interference between the Game Boy SoC and the system speakers on Game Boy #1."
-msgstr ""
+msgstr "Controla el volumen del zumbido causado por la interferencia eléctrica entre el SoC de la Game Boy y los altavoces del sistema en Game Boy #1."
 
 msgctxt "#30129"
 msgid "Controls the volume of the buzzing effect caused by the electrical interference between the Game Boy SoC and the system speakers on Game Boy #2."
-msgstr ""
+msgstr "Controla el volumen del zumbido causado por la interferencia eléctrica entre el SoC de la Game Boy y los altavoces del sistema en Game Boy #2."
 
 msgctxt "#30130"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30131"
 msgid "Configure input parameters: rumble support."
-msgstr ""
+msgstr "Configura los parámetros de entrada: compatibilidad con vibración."
 
 msgctxt "#30132"
 msgid "Defines which type of content should trigger rumble effects."
-msgstr ""
+msgstr "Define qué tipo de contenido activa los efectos de vibración."
 
 msgctxt "#30133"
 msgid "Only for rumble-enabled games"
-msgstr ""
+msgstr "Solo en juegos con vibración"
 
 msgctxt "#30134"
 msgid "Never"
-msgstr ""
+msgstr "Nunca"
 
 msgctxt "#30135"
 msgid "Defines which type of content should trigger rumble effects when played on Game Boy #1."
-msgstr ""
+msgstr "Define qué tipo de contenido activa los efectos de vibración al jugar en Game Boy #1."
 
 msgctxt "#30136"
 msgid "Defines which type of content should trigger rumble effects when played on Game Boy #2."
-msgstr ""
+msgstr "Define qué tipo de contenido activa los efectos de vibración al jugar en Game Boy #2."
 
 msgctxt "#30137"
 msgid "Game Boy Advance"
-msgstr ""
+msgstr "Game Boy Advance"
 
 msgctxt "#30138"
 msgid "Super Game Boy PAL"
-msgstr ""
+msgstr "Super Game Boy PAL"
 
 msgctxt "#30139"
 msgid "Super Game Boy 2"
-msgstr ""
+msgstr "Super Game Boy 2"
 
 msgctxt "#30140"
 msgid "Emulated Model (Requires Restart)"
@@ -471,7 +471,7 @@ msgstr "Modelo Emulado (Requiere Reiniciar)"
 
 msgctxt "#30141"
 msgid "Auto Detected SGB Model (Requires Restart)"
-msgstr "Detección Automática Modelo SGB (Requiere Reiniciar)"
+msgstr "Modelo SGB Detectado Automáticamente (Requiere Reiniciar)"
 
 msgctxt "#30142"
 msgid "Real Time Clock Emulation"
@@ -479,7 +479,7 @@ msgstr "Emulación de Reloj en Tiempo Real"
 
 msgctxt "#30143"
 msgid "Link Cable Emulation"
-msgstr "Emulación Cable Game Link"
+msgstr "Emulación del Cable Link"
 
 msgctxt "#30144"
 msgid "Screen Layout"
@@ -495,7 +495,7 @@ msgstr "Modelo Emulado para Game Boy #1 (Requiere Reiniciar)"
 
 msgctxt "#30147"
 msgid "Auto Detected SGB Model for Game Boy #1 (Requires Restart)"
-msgstr "Detección Automática Modelo SGB para Game Boy #1 (Requiere Reiniciar)"
+msgstr "Modelo SGB Detectado Automáticamente para Game Boy #1 (Requiere Reiniciar)"
 
 msgctxt "#30148"
 msgid "Emulated Model for Game Boy #2 (Requires Restart)"
@@ -503,7 +503,7 @@ msgstr "Modelo Emulado para Game Boy #2 (Requiere Reiniciar)"
 
 msgctxt "#30149"
 msgid "Auto Detected SGB Model for Game Boy #2 (Requires Restart)"
-msgstr "Detección Automática Modelo SGB para Game Boy #2 (Requiere Reiniciar)"
+msgstr "Modelo SGB Detectado Automáticamente para Game Boy #2 (Requiere Reiniciar)"
 
 msgctxt "#30150"
 msgid "GB Mono Palette"
@@ -511,11 +511,11 @@ msgstr "Paleta Monocromática GB"
 
 msgctxt "#30151"
 msgid "GBC Color Correction"
-msgstr "Corrección Color GBC"
+msgstr "Corrección de Color GBC"
 
 msgctxt "#30152"
 msgid "Ambient Light Temperature"
-msgstr "Temperatura Luz Ambiente"
+msgstr "Temperatura de la Luz Ambiente"
 
 msgctxt "#30153"
 msgid "Display Border"
@@ -531,19 +531,19 @@ msgstr "Paleta Monocromática GB para Game Boy #2"
 
 msgctxt "#30156"
 msgid "GBC Color Correction for Game Boy #1"
-msgstr "Corrección Color GBC para Game Boy #1"
+msgstr "Corrección de Color GBC para Game Boy #1"
 
 msgctxt "#30157"
 msgid "GBC Color Correction for Game Boy #2"
-msgstr "Corrección Color GBC para Game Boy #2"
+msgstr "Corrección de Color GBC para Game Boy #2"
 
 msgctxt "#30158"
 msgid "Ambient Light Temperature for Game Boy #1"
-msgstr "Temperatura Luz Ambiente para Game Boy #1"
+msgstr "Temperatura de la Luz Ambiente para Game Boy #1"
 
 msgctxt "#30159"
 msgid "Ambient Light Temperature for Game Boy #2"
-msgstr "Temperatura Luz Ambiente para Game Boy #2"
+msgstr "Temperatura de la Luz Ambiente para Game Boy #2"
 
 msgctxt "#30160"
 msgid "Highpass Filter"
