@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.sameboy\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2021-08-23 22:56i\n"
-"PO-Revision-Date: 2026-12-18 18:06+0000\n"
+"PO-Revision-Date: 2026-12-19 10:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-sameboy/es_es/>\n"
 "Language: es_es\n"
@@ -35,7 +35,7 @@ msgstr "Configura la selección del hardware base."
 
 msgctxt "#30032"
 msgid "Chooses which system model the content should be started on. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr "Elige el modelo de sistema con el que se inicia el contenido. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
+msgstr "Selecciona el modelo de sistema con el que se inicia el contenido. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30033"
 msgid "Auto Detect DMG/CGB"
@@ -107,7 +107,7 @@ msgstr "Selecciona cuál de los dos sistemas Game Boy emulados emite el audio."
 
 msgctxt "#30050"
 msgid "Chooses which system model the content should be started on for Game Boy #1. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr "Elige el modelo de sistema con el que se inicia el contenido para Game Boy #1. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
+msgstr "Selecciona el modelo de sistema con el que se inicia el contenido para Game Boy #1. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30051"
 msgid "Specifies which model of Super Game Boy hardware to emulate when SGB content is automatically detected for Game Boy #1. This option requires a content restart in order to take effect."
@@ -115,7 +115,7 @@ msgstr "Especifica qué modelo de hardware Super Game Boy se emula cuando se det
 
 msgctxt "#30052"
 msgid "Chooses which system model the content should be started on for Game Boy #2. Certain games may activate special in-game features when ran on specific models. This option requires a content restart in order to take effect."
-msgstr "Elige el modelo de sistema con el que se inicia el contenido para Game Boy #2. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
+msgstr "Selecciona el modelo de sistema con el que se inicia el contenido para Game Boy #2. Algunos juegos pueden activar funciones especiales al ejecutarse en determinados modelos. Esta opción requiere reiniciar el contenido para surtir efecto."
 
 msgctxt "#30053"
 msgid "Specifies which model of Super Game Boy hardware to emulate when SGB content is automatically detected for Game Boy #2. This option requires a content restart in order to take effect."
